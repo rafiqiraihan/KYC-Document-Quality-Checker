@@ -37,8 +37,8 @@ def get_image_paths():
 # Split Dataset
 
 def split_dataset(image_path):
-    train_val, test = train_test_split(image_path, test_size=0.1, random_state=42)
-    train, val = train_test_split(train_val, test_size=50, random_state=42)
+    train_val, test = train_test_split(image_path, test_size=0.2, random_state=42)
+    train, val = train_test_split(train_val, test_size=0.2, random_state=42)
 
     return {
         "train": train,

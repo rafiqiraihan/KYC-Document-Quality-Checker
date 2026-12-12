@@ -8,10 +8,10 @@ class DocumentQualityClassifier(nn.Module):
     MobileNetV3-Small for document image quality classification.
     
     Classes:
-        0: good
-        1: blur
-        2: low_light
-        3: glare
+        0: blur
+        1: glare
+        2: good
+        3: low_light
     """
 
     def __init__(

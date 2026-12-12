@@ -3,7 +3,6 @@
 dataset/
 
 # Model weights
-models/
 *.pth
 *.pt
 *.onnx
@@ -23,3 +22,9 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+
+# Checkpoints
+checkpoints/
+
+# Personal learning materials
+torchvision/
